@@ -1,4 +1,5 @@
-# Frequently Asked Questions
+## Frequently Asked Questions
+**
 
 ### Why am I seeing 'java.lang Exception: Challenge not found`?
 Try closing (force quit) and reopening Tachiyomi.
