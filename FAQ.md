@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+# Frequently Asked Questions
 * [Why am I seeing 'java.lang Exception: Challenge not found`?](#why-am-i-seeing-javalang-exception-challenge-not-found)
 * [What are the most popular extensions?](#what-are-the-most-popular-extensions)
 * [Why don't I have extensions or any sources in the catalog?](#why-dont-i-have-extensions-or-any-sources-in-the-catalog)
