@@ -14,15 +14,15 @@
 * [Can you make it possible to store manga on both internal storage and external sd card?](#can-you-make-it-possible-to-store-manga-on-both-internal-storage-and-external-sd-card)
 * [Why do I see "attempt to invoke virtual method 'com.hippo.unifile...'", what can I do to fix it?](#why-do-i-see-attempt-to-invoke-virtual-method-comhippounifile-what-can-i-do-to-fix-it)
 * [What extensions are there in the multiextension extensions (Ex. Foolslide, Genkan, Madara)?](#what-extensions-are-there-in-the-multiextension-extensions-ex-foolslide-genkan-madara)
-***
+##
 
 ### Why am I seeing 'java.lang Exception: Challenge not found`?
 Try closing (force quit) and reopening Tachiyomi.
-***
+##
 
 ### What are the most popular extensions? 
 In order, it would be MangaDex, MangaSee, and MangaRock
-***
+##
 
 ### Why don't I have extensions or any sources in the catalog? 
 
@@ -55,48 +55,48 @@ In order, it would be MangaDex, MangaSee, and MangaRock
 
 </details>
 
-***
+##
 
 ### Why am I getting a 503 in (this source)?
 This may be on account that the source you selected has Cloudflare protection on, so you will need to do a captcha through webview (Not your browser).
 To do this, you will need to find a manga in your library that is from the source you're trying to access, tap on the overflow menu in the Info tab (3 dots), open in Webview, and do the captcha there (wait for the page to finish loading). Be sure to press back rather than exit the app and if that does not work, use the back arrow.
-***
+##
 
 ### I lost everything, what now?
 Tachiyomi is still in beta. Some design changes or unexpected errors may lead to data loss. While I try for them not to happen, sometimes it is unavoidable. To avoid this in the future, you can use the automatic backup feature in Settings. If your file manager supports it, you may even backup to Google Drive.
-***
+##
 
 ### Any way to have automatic updates?
 The Tachiyomi app now has in-app updating, so if you go to Settings > About > Version to check for updates, you can force an update there or wait for the app to notify you. 
-***
+##
 
 ### Downloads are unstable.  
 Be aware that it could be a network issue on your device or on the catalog you are trying to download from.
-***
+##
 
 ### I have an issue with an source from an extension I downloaded.
 Create your issue or see if it's already been listed [**here**](https://github.com/inorichi/tachiyomi-extensions/issues).
-***
+##
 
 ### Why are some images not displayed?
 Aside from network issues, it could be because the images are too big or the decoder doesn't support that image.
-***
+##
 
 ### Some covers are white after restoring from backup.
 The url to the cover has changed. To fix this, refresh the metadata of your library in Settings > Advanced.
-***
+##
 
 ### I can't find a manga in MAL's search results.
 You can search a manga from your MAL list like this: _my: \<manga\>_. [#65](https://github.com/inorichi/tachiyomi/issues/65)
-***
+##
 
 ### Why do I get a 'App Not installed' error when installing?
 F-Droid uses a different signing key than my release, so you can't switch between them. Nevertheless, you can backup and restore the data between versions. [#230](https://github.com/inorichi/tachiyomi/issues/230)
-***
+##
 
 ### Can you make it possible to store manga on both internal storage and external sd card?
 At the moment, no. You could try using symlinks (requires root).
-***
+##
 
 ### Why do I see "attempt to invoke virtual method 'com.hippo.unifile...'", what can I do to fix it?
 This error can be caused by a variety of reasons, all to do with storage.
@@ -105,7 +105,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 3. If you're downloading and this error pops up, that means the app might not be able to access the folder you're trying to download to.
    * This may be because the folder is corrupted or does not exist. Use a file manager to check that the folder(s) actually exist and every folder in the sequence is available and accessible.
    * The drive you're writing to is corrupted. Check using a file manager to see if it is accessible.
-***
+##
 
 ### What extensions are there in the multiextension extensions (Ex. Foolslide, Genkan, Madara)?
 
