@@ -87,7 +87,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 
 ### What extensions are there in the multiextension extensions (Ex. Foolslide, Genkan, Madara)?
 <details>
-<summary>1. Comicake</summary>
+<summary>1. <b>Comicake</b></summary>
 <br>
 
 + Whim Scans 
@@ -97,7 +97,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 </details>
 
 <details>
-<summary>2. Foolslide</summary>
+<summary>2. <b>Foolslide</b></summary>
 <br>
 
 + Jamini’s Box
@@ -132,7 +132,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 </details>
 
 <details>
-<summary>3. Genkan</summary>
+<summary>3. <b>Genkan</b></summary>
 <br>
 
 + Leviatan Scans
@@ -145,7 +145,7 @@ This error can be caused by a variety of reasons, all to do with storage.
    
 
 <details>
-<summary>4. Madara</summary>
+<summary>4. <b>Madara</b></summary>
 <br>
 
 + Mangasushi
@@ -177,7 +177,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 </details>
 
 <details>
-<summary>5. My Manga Reader CMS</summary>
+<summary>5. <b>My Manga Reader CMS</b></summary>
 <br>
 
 + مانجا اون لاين
@@ -208,7 +208,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 </details>
 
 <details>
-<summary>6. MangaCards</summary>
+<summary>6. <b>MangaCards</b></summary>
 <br>
 
 + Valhalla Scans
