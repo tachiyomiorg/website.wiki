@@ -26,32 +26,33 @@ In order, it would be MangaDex, MangaSee, and MangaRock
 
 ### Why don't I have extensions or any sources in the catalog? 
 
-`A:` Tachiyomi 0.8.4 and above no longer have preinstalled extensions, so when upgrading or installing versions above this, installing the extensions you use will be required to install extensions from the extensions menu (the one with the puzzle piece)
+**A:** Tachiyomi 0.8.4 and above no longer have preinstalled extensions, so when upgrading or installing versions above this, installing the extensions you use will be required to install extensions from the extensions menu (the one with the puzzle piece)
 
-`B:` If you're getting a "Loader not implemented" error after clicking on a manga, you will need to reinstall the extensions you used to use. Which number in the menu corresponds to which is below. Be aware that Batoto is deprecated so you will need to migrate from that source to others.
+**B:** If you're getting a "Loader not implemented" error after clicking on a manga, you will need to reinstall the extensions you used to use. Which number in the menu corresponds to which is below. Be aware that Batoto is deprecated so you will need to migrate from that source to others.
 
 <details>
   <summary><b>Click to expand list!</b></summary>
-  
-1: Batoto
+  <br>
 
-2: Mangahere
-
-3: Mangafox
-
-4: Kissmanga
-
-5: Readmanga
-
-6: Mintmanga
-
-7: Mangachan
-
-8: ReadMangaToday
-
-9: Mangasee
-
-10: WieManga
+> 1. Batoto
+>
+> 1. Mangahere
+>
+> 1. Mangafox
+>
+> 1. Kissmanga
+>
+> 1. Readmanga
+>
+> 1. Mintmanga
+>
+> 1. Mangachan
+>
+> 1. ReadMangaToday
+>
+> 1. Mangasee
+>
+> 1. WieManga
 
 </details>
 
@@ -116,9 +117,9 @@ This error can be caused by a variety of reasons, all to do with storage.
 <summary>1. <b>Comicake</b></summary>
 <br>
 
-+ Whim Scans 
-+ Champion Scans
-+ LetItGo Scans
+> + Whim Scans 
+> + Champion Scans
+> + LetItGo Scans
 
 </details>
 
@@ -126,34 +127,34 @@ This error can be caused by a variety of reasons, all to do with storage.
 <summary>2. <b>Foolslide</b></summary>
 <br>
 
-+ Jamini’s Box
-+ Helvetica Scans
-+ Sense-Scans
-+ Kirei Cake
-+ Silent Sky
-+ Mangatellers
-+ Iskultrip Scans
-+ Anata no Motokare
-+ Death Toll Scans
-+ DKThias Scanlations
-+ World Three
-+ Doki Fansubs
-+ Yuri-ism
-+ Ajia no Scantrad
-+ One Time Scans
-+ Tsubasa Society
-+ MangaScouts
-+ Storm in Heaven
-+ Lilyreader
-+ Midnight Haven
-+ Russification/Русификация
-+ Evil Flowers
-+ AkaiYuhiMun team
-+ LupiTeam
-+ HentaiCafe
-+ ShoujoSense
-+ The Cat Scans
-+ ShojouHearts
+> + Jamini’s Box
+> + Helvetica Scans
+> + Sense-Scans
+> + Kirei Cake
+> + Silent Sky
+> + Mangatellers
+> + Iskultrip Scans
+> + Anata no Motokare
+> + Death Toll Scans
+> + DKThias Scanlations
+> + World Three
+> + Doki Fansubs
+> + Yuri-ism
+> + Ajia no Scantrad
+> + One Time Scans
+> + Tsubasa Society
+> + MangaScouts
+> + Storm in Heaven
+> + Lilyreader
+> + Midnight Haven
+> + Russification/Русификация
+> + Evil Flowers
+> + AkaiYuhiMun team
+> + LupiTeam
+> + HentaiCafe
+> + ShoujoSense
+> + The Cat Scans
+> + ShojouHearts
 
 </details>
 
@@ -161,12 +162,12 @@ This error can be caused by a variety of reasons, all to do with storage.
 <summary>3. <b>Genkan</b></summary>
 <br>
 
-+ Leviatan Scans
-+ Psycho Play
-+ One Shot Scans
-+ KaguyaDex
-+ Komi Scans
-+ Hunlight Scans
+> + Leviatan Scans
+> + Psycho Play
+> + One Shot Scans
+> + KaguyaDex
+> + Komi Scans
+> + Hunlight Scans
 </details>
    
 
@@ -174,71 +175,71 @@ This error can be caused by a variety of reasons, all to do with storage.
 <summary>4. <b>Madara</b></summary>
 <br>
 
-+ Mangasushi
-+ NinjaScans
-+ ReadManhua
-+ ZeroScans
-+ IsekaiScans
-+ Happy Tea Scans
-+ Just For Fun
-+ Agent of Change Translations
-+ Kanjiku
-+ KomikGo
-+ Luxy Scans
-+ Tritinia Scans
-+ Tsubaki No Scan
-+ Yokai Jump
-+ ZManga
-+ Mangazuki.me
-+ Mangazuki.online
-+ Mangazuki.club
-+ 1st Kiss
-+ Mangalike
-+ Manga SY
-+ Manhwa Club
-+ WuxiaWorld
-+ Yo Manga
-+ ManyToon
-+ Chibi Manga
+> + Mangasushi
+> + NinjaScans
+> + ReadManhua
+> + ZeroScans
+> + IsekaiScans
+> + Happy Tea Scans
+> + Just For Fun
+> + Agent of Change Translations
+> + Kanjiku
+> + KomikGo
+> + Luxy Scans
+> + Tritinia Scans
+> + Tsubaki No Scan
+> + Yokai Jump
+> + ZManga
+> + Mangazuki.me
+> + Mangazuki.online
+> + Mangazuki.club
+> + 1st Kiss
+> + Mangalike
+> + Manga SY
+> + Manhwa Club
+> + WuxiaWorld
+> + Yo Manga
+> + ManyToon
+> + Chibi Manga
 </details>
 
 <details>
 <summary>5. <b>My Manga Reader CMS</b></summary>
 <br>
 
-+ مانجا اون لاين
-+ Read Comics Online
-+ Biamam Scans
-+ Fallen Angels
-+ Hatigarm Scans
-+ Mangawww Reader
-+ ZXComic
-+ White Cloud Pavilion
-+ MangaTreat Scans
-+ SOS Scanltaion
-+ Scan FR
-+ Scan VF
-+ Komikid
-+ ToraScans
-+ Comic Space
-+ Mangas Yuri
-+ Dracaena
-+ Nikushima
-+ Anigai Clan
-+ MangaHanta
-+ Fallen Angel Scans
-+ LeoManga
-   + Mangadoor
-   + Mangas.pw
-   + HentaiShark
+> + مانجا اون لاين
+> + Read Comics Online
+> + Biamam Scans
+> + Fallen Angels
+> + Hatigarm Scans
+> + Mangawww Reader
+> + ZXComic
+> + White Cloud Pavilion
+> + MangaTreat Scans
+> + SOS Scanltaion
+> + Scan FR
+> + Scan VF
+> + Komikid
+> + ToraScans
+> + Comic Space
+> + Mangas Yuri
+> + Dracaena
+> + Nikushima
+> + Anigai Clan
+> + MangaHanta
+> + Fallen Angel Scans
+> + LeoManga
+>    + Mangadoor
+>    + Mangas.pw
+>    + HentaiShark
 </details>
 
 <details>
 <summary>6. <b>MangaCards</b></summary>
 <br>
 
-+ Valhalla Scans
-+ NANI? Scans
+> + Valhalla Scans
+> + NANI? Scans
 
 </details>
 
