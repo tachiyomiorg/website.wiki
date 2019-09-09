@@ -1,5 +1,20 @@
 ## Frequently Asked Questions
-**
+* [Why am I seeing 'java.lang Exception: Challenge not found`?](#why-am-i-seeing-javalang-exception-challenge-not-found)
+* [What are the most popular extensions?](#what-are-the-most-popular-extensions)
+* [Why don't I have extensions or any sources in the catalog?](#why-dont-i-have-extensions-or-any-sources-in-the-catalog)
+* [Why am I getting a 503 in (this source)?](#why-am-i-getting-a-503-in-this-source)
+* [I lost everything, what now?](#i-lost-everything-what-now)
+* [Any way to have automatic updates?](#any-way-to-have-automatic-updates)
+* [Downloads are unstable.](#downloads-are-unstable)
+* [I have an issue with an source from an extension I downloaded.](#i-have-an-issue-with-an-source-from-an-extension-i-downloaded)
+* [Why are some images not displayed?](#why-are-some-images-not-displayed)
+* [Some covers are white after restoring from backup.](#some-covers-are-white-after-restoring-from-backup)
+* [I can't find a manga in MAL's search results.](#i-cant-find-a-manga-in-mals-search-results)
+* [Why do I get a 'App Not installed' error when installing?](#why-do-i-get-a-app-not-installed-error-when-installing)
+* [Can you make it possible to store manga on both internal storage and external sd card?](#can-you-make-it-possible-to-store-manga-on-both-internal-storage-and-external-sd-card)
+* [Why do I see "attempt to invoke virtual method 'com.hippo.unifile...'", what can I do to fix it?](#why-do-i-see-attempt-to-invoke-virtual-method-comhippounifile-what-can-i-do-to-fix-it)
+* [What extensions are there in the multiextension extensions (Ex. Foolslide, Genkan, Madara)?](#what-extensions-are-there-in-the-multiextension-extensions-ex-foolslide-genkan-madara)
+***
 
 ### Why am I seeing 'java.lang Exception: Challenge not found`?
 Try closing (force quit) and reopening Tachiyomi.
@@ -11,10 +26,13 @@ In order, it would be MangaDex, MangaSee, and MangaRock
 
 ### Why don't I have extensions or any sources in the catalog? 
 
-A: Tachiyomi 0.8.4 and above no longer have preinstalled extensions, so when upgrading or installing versions above this, installing the extensions you use will be required to install extensions from the extensions menu (the one with the puzzle piece)
+`A:` Tachiyomi 0.8.4 and above no longer have preinstalled extensions, so when upgrading or installing versions above this, installing the extensions you use will be required to install extensions from the extensions menu (the one with the puzzle piece)
 
-B: If you're getting a "Loader not implemented" error after clicking on a manga, you will need to reinstall the extensions you used to use. Which number in the menu corresponds to which is below. Be aware that Batoto is deprecated so you will need to migrate from that source to others.
+`B:` If you're getting a "Loader not implemented" error after clicking on a manga, you will need to reinstall the extensions you used to use. Which number in the menu corresponds to which is below. Be aware that Batoto is deprecated so you will need to migrate from that source to others.
 
+<details>
+  <summary>Click to expand list!</summary>
+  
 1: Batoto
 
 2: Mangahere
@@ -34,6 +52,8 @@ B: If you're getting a "Loader not implemented" error after clicking on a manga,
 9: Mangasee
 
 10: WieManga
+</details>
+
 ***
 
 ### Why am I getting a 503 in (this source)?
