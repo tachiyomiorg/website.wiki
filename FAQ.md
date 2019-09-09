@@ -31,7 +31,7 @@ In order, it would be MangaDex, MangaSee, and MangaRock
 `B:` If you're getting a "Loader not implemented" error after clicking on a manga, you will need to reinstall the extensions you used to use. Which number in the menu corresponds to which is below. Be aware that Batoto is deprecated so you will need to migrate from that source to others.
 
 <details>
-  <summary>Click to expand list!</summary>
+  <summary><b>Click to expand list!</b></summary>
   
 1: Batoto
 
