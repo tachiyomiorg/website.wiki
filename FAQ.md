@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-* [Why am I seeing 'java.lang Exception: Challenge not found`?](#why-am-i-seeing-javalang-exception-challenge-not-found)
+* [Why am I seeing "java.lang Exception: Challenge not found"?](#why-am-i-seeing-javalang-exception-challenge-not-found)
 * [What are the most popular extensions?](#what-are-the-most-popular-extensions)
 * [Why don't I have extensions or any sources in the catalog?](#why-dont-i-have-extensions-or-any-sources-in-the-catalog)
 * [Why am I getting a 503 in (this source)?](#why-am-i-getting-a-503-in-this-source)
@@ -52,6 +52,7 @@ In order, it would be MangaDex, MangaSee, and MangaRock
 9: Mangasee
 
 10: WieManga
+
 </details>
 
 ***
@@ -102,11 +103,15 @@ This error can be caused by a variety of reasons, all to do with storage.
 1. Most commonly it is caused by full storage, check to see if your device or SD Card is full
 2. Tachiyomi doesn't have access to SD card enabled in permissions for the app
 3. If you're downloading and this error pops up, that means the app might not be able to access the folder you're trying to download to.
-  * This may be because the folder is corrupted or does not exist. Use a file manager to check that the folder(s) actually exist and every folder in the sequence is available and accessible.
-  * The drive you're writing to is corrupted. Check using a file manager to see if it is accessible.
+   * This may be because the folder is corrupted or does not exist. Use a file manager to check that the folder(s) actually exist and every folder in the sequence is available and accessible.
+   * The drive you're writing to is corrupted. Check using a file manager to see if it is accessible.
 ***
 
 ### What extensions are there in the multiextension extensions (Ex. Foolslide, Genkan, Madara)?
+
+<details>
+  <summary><b>Click to expand list!</b></summary>
+<br>
 <details>
 <summary>1. <b>Comicake</b></summary>
 <br>
@@ -234,5 +239,7 @@ This error can be caused by a variety of reasons, all to do with storage.
 
 + Valhalla Scans
 + NANI? Scans
+
+</details>
 
 </details>
